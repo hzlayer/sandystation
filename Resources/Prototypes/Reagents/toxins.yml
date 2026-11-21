@@ -563,6 +563,7 @@
           - XenobioSlime # Goobstation - XenobioSlime
           - Hydrakin # Fuck you
           - Xelthia # Omu Fuck you as well
+          - Synth # Goob - Afterlight synths
           inverted: true
         type: Local
         visualType: MediumCaution
@@ -580,6 +581,7 @@
           - XenobioSlime # Goobstation - XenobioSlime
           - Hydrakin # Fuck you
           - Xelthia # Fuck you as well
+          - Synth # Goob - Afterlight synths
           inverted: true
       - !type:HealthChange
         conditions:
@@ -591,6 +593,8 @@
           - Yowie # Goobstation - Yowie
           - XenobioSlime # Goobstation - XenobioSlime
           - Xelthia # Omu oh my god bruh
+          - Hydrakin # Fuck you
+          - Synth # Goob - Afterlight synths
           inverted: true
         damage:
           types:
@@ -731,8 +735,8 @@
       effects:
       - !type:HealthChange
         conditions:
-        - !type:MetabolizerTypeCondition # Goobstation - Yowie
-          type: [ Yowie ]
+        - !type:MetabolizerTypeCondition # Goobstation - Yowie, Synth
+          type: [ Yowie, Synth ]
           inverted: true
         damage:
           types:
