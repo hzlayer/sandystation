@@ -9,6 +9,9 @@
     equipmentWhitelist:
       tags:
       - CombatMech
+  - type: MovementSpeedModifier #sandystation edit, mechs aint slow
+    baseWeightlessAcceleration: 2
+    baseWeightlessModifier: 3
 
 - type: entity
   id: IndustrialMech
@@ -39,6 +42,9 @@
     equipmentWhitelist:
       tags:
       - SmallMech
+  - type: MovementSpeedModifier #sandystation edit, mechs aint slow
+    baseweightlessAcceleration: 2
+    baseweightlessModifier: 3
 
 # Ripley MK-II
 - type: entity
@@ -64,7 +70,7 @@
     baseState: ripleymkii
     openState: ripleymkii-open
     brokenState: ripleymkii-broken
-    mechToPilotDamageMultiplier: 0.4
+    mechToPilotDamageMultiplier: 0.0
     airtight: true
     pilotWhitelist:
       components:
@@ -125,7 +131,7 @@
     baseState: clarke
     openState: clarke-open
     brokenState: clarke-broken
-    mechToPilotDamageMultiplier: 0.5
+    mechToPilotDamageMultiplier: 0.0
     airtight: true
     pilotWhitelist:
       components:
@@ -142,6 +148,8 @@
   - type: MovementSpeedModifier
     baseWalkSpeed: 3.5
     baseSprintSpeed: 3.5 #Goobedit
+    baseWeightlessAcceleration: 2 #sandystation, space mechs aint slow
+    baseWeightlessModifier: 3
   - type: CanMoveInAir
   - type: MovementAlwaysTouching
   - type: StaticPrice
@@ -199,7 +207,7 @@
     baseState: gygax
     openState: gygax-open
     brokenState: gygax-broken
-    mechToPilotDamageMultiplier: 0.3
+    mechToPilotDamageMultiplier: 0.0
     airtight: true
     pilotWhitelist:
       components:
@@ -226,6 +234,8 @@
     - DoorBumpOpener
     - FootstepSound
     - Gygax
+  - type: Mech         #sandysation, add mech overclocking
+  mechOverclockAction: ActionMechOverclock
 
 - type: entity
   id: MechGygaxBattery
@@ -261,7 +271,7 @@
     baseState: durand
     openState: durand-open
     brokenState: durand-broken
-    mechToPilotDamageMultiplier: 0.25
+    mechToPilotDamageMultiplier: 0.0
     airtight: true
     maxIntegrity: 400
     pilotWhitelist:
@@ -331,7 +341,7 @@
     baseState: marauder
     openState: marauder-open
     brokenState: marauder-broken
-    mechToPilotDamageMultiplier: 0.1
+    mechToPilotDamageMultiplier: 0.0
     airtight: true
     maxIntegrity: 500
     maxEquipmentAmount: 4
@@ -407,7 +417,7 @@
     baseState: seraph
     openState: seraph-open
     brokenState: seraph-broken
-    mechToPilotDamageMultiplier: 0.05
+    mechToPilotDamageMultiplier: 0.0
     airtight: true
     maxIntegrity: 550
     maxEquipmentAmount: 5
@@ -486,7 +496,7 @@
     baseState: darkgygax
     openState: darkgygax-open
     brokenState: darkgygax-broken
-    mechToPilotDamageMultiplier: 0.15
+    mechToPilotDamageMultiplier: 0.0
     airtight: true
     maxIntegrity: 300
     maxEquipmentAmount: 4
@@ -515,6 +525,8 @@
     doAfterDelay: 20
   - type: StaticPrice
     price: 15000 # Some respect if you steal one of these.
+  - type: Mech #sandystation, add mech overclocking
+  mechOverclockAction: ActionMechOverclock
 
 - type: entity
   id: MechGygaxSyndieBattery
@@ -562,7 +574,7 @@
     baseState: mauler
     openState: mauler-open
     brokenState: mauler-broken
-    mechToPilotDamageMultiplier: 0.1
+    mechToPilotDamageMultiplier: 0.0
     airtight: true
     maxIntegrity: 500
     maxEquipmentAmount: 5
