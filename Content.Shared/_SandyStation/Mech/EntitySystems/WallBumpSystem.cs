@@ -66,9 +66,7 @@ public sealed class WallBumpSystem : EntitySystem
         var velocity = physics.LinearVelocity;
 
         if (!float.IsFinite(velocity.X) || !float.IsFinite(velocity.Y))
-        {
-            Logger.Warning(
-                $"Wall bump ignored: invalid velocity {velocity} on {ToPrettyString(uid)}");
+        {;
             return;
         }
 
@@ -99,8 +97,12 @@ public sealed class WallBumpSystem : EntitySystem
         var now = _timing.CurTime;
         if (now < comp.NextBumpTime)
             return;
+        if (!float.IsFinite(damage))
+            return;
 
         var appliedDamage = new DamageSpecifier(structural, damage);
+
+
         _damageable.TryChangeDamage(other, appliedDamage, ignoreResistances: true, origin: uid);
         comp.NextBumpTime = now + comp.BumpCooldown;
         _audio.PlayPvs(new SoundCollectionSpecifier("MetalThud"), uid);
