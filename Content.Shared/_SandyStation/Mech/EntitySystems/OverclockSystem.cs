@@ -6,6 +6,7 @@ using Content.Shared.Mech.Events;
 using Content.Shared.Movement.Components;
 using Content.Shared.Mech.EntitySystems;
 using Content.Goobstation.Maths.FixedPoint;
+using Robust.Shared.Physics.Components;
 
 namespace Content.Shared.Mech;
 
@@ -14,11 +15,23 @@ public sealed class OverclockSystem : EntitySystem
     [Dependency]
     private readonly SharedMechSystem _mechSystem = default!;
 
+    [Dependency]
+    private readonly MovementSpeedModifierSystem _movementSpeed = default!;
+
     public override void Initialize()
     {
         base.Initialize();
 
         SubscribeLocalEvent<OverclockComponent, OverclockActionEvent>(OnOverclockAction);
+        SubscribeLocalEvent<OverclockComponent, RefreshMovementSpeedModifiersEvent>(OnRefreshMovementSpeedModifiers);
+    }
+
+    private void OnRefreshMovementSpeedModifiers(EntityUid uid,OverclockComponent component,RefreshMovementSpeedModifiersEvent args)
+    {
+        if (!component.Enabled)
+            return;
+
+        args.ModifySpeed(component.OverclockMultiplier);
     }
 
     private void OnOverclockAction(EntityUid uid, OverclockComponent component, OverclockActionEvent args)
@@ -41,16 +54,9 @@ public sealed class OverclockSystem : EntitySystem
         if (!TryComp<MovementSpeedModifierComponent>(uid, out var movement))
             return;
 
-        if (comp.Enabled)
-        {
-            movement.WalkSpeedModifier *= comp.OverclockMultiplier;
-            movement.SprintSpeedModifier *= comp.OverclockMultiplier;
-        }
-        else
-        {
-            movement.WalkSpeedModifier = 1;
-            movement.SprintSpeedModifier = 1;
-        }
+        
+        _movementSpeed.RefreshMovementSpeedModifiers(uid);
+        Dirty(uid, comp);
     }
 
 
@@ -60,27 +66,37 @@ public sealed class OverclockSystem : EntitySystem
         
         var query = EntityQueryEnumerator<OverclockComponent, MechComponent>();
 
-        while (query.MoveNext(out var uid, out var overlock, out var mech))
+        while (query.MoveNext(out var uid, out var overclock, out var mech))
         {
-            if (!overlock.Enabled)
+            if (!overclock.Enabled)
                 continue;
 
-            var drain = overlock.ExtraPowerConsumption * frameTime;
+            if (mech.Energy <= 0)
+            {
+                overclock.Enabled = false;
+                Dirty(uid, overclock);
+                _movementSpeed.RefreshMovementSpeedModifiers(uid);
+                continue;
+            }
 
-            var energycost = (FixedPoint2) drain;
-            if (TryComp<MechComponent>(uid, out var mechid))
+            if (!TryComp<PhysicsComponent>(uid, out var physics))
+                continue;
+
+            if (physics.LinearVelocity.Length() < 0.5f)
+                continue;
+
+            var drain = (FixedPoint2) (overclock.ExtraPowerConsumption * frameTime);
+
+           
+            if (!TryComp<MechComponent>(uid, out var mechid))
                 return;
 
-            if (!_mechSystem.TryChangeEnergy(uid, -energycost, mechid))
+            if (!_mechSystem.TryChangeEnergy(uid, -drain, mech)
+           || mech.Energy <= 0)
             {
-                if (!TryComp<MovementSpeedModifierComponent>(uid, out var movement))
-                    return;
-                if (!TryComp<OverclockComponent>(uid, out var comp))
-                    return;
-                overlock.Enabled = false;
-                movement.WalkSpeedModifier = 1;
-                movement.SprintSpeedModifier = 1;
-                Dirty(uid, comp);
+                overclock.Enabled = false;
+                Dirty(uid, overclock);
+                _movementSpeed.RefreshMovementSpeedModifiers(uid);
             }
 
         }

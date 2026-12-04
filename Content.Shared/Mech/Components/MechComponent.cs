@@ -160,6 +160,14 @@ public sealed partial class MechComponent : Component
     public EntProtoId MechUiAction = "ActionMechOpenUI";
     [DataField]
     public EntProtoId MechEjectAction = "ActionMechEject";
+    [DataField]
+    public EntProtoId MechOverclockAction = "ActionMechOverclock";
+    [ViewVariables]
+    public EntityUid? MechOverclockActionEntity;
+    [DataField]
+    public EntProtoId WallBumpAction = "ActionWallBump";
+    [ViewVariables]
+    public EntityUid? WallBumpActionEntity;
     #endregion
 
     #region Visualizer States
