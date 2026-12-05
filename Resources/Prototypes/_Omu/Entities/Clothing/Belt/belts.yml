@@ -84,9 +84,6 @@
       - Whistle
       - BalloonPopper
       - ScatteringGrenade
-  - type: GuideHelp
-    guides:
-    - KungFuDragon
   - type: StealTarget
     stealGroup: WeaponSecHeadSword
 
