@@ -55,7 +55,6 @@
   description: Doubles movement speed at the cost of increased power consumption.
   components:
   - type: InstantAction
-    useDelay: 0.5
     event: !type:OverclockActionEvent
   - type: Action
     icon:
@@ -68,7 +67,6 @@
   description: Toggle the ability for the mech to smash into walls
   components:
   - type: InstantAction
-    useDelay: 0.5
     event: !type:WallBumpActionEvent
   - type: Action
     icon:
