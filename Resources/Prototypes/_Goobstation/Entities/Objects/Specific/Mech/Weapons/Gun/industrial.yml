@@ -39,7 +39,7 @@
         whitelist:
           tags:
           - PKAUpgrade
-# TODO: Plasma Cutter
+# Sandystation add plasma cutter
 - type: entity
   id: WeaponMechIndustrialPlasmaCutter
   name: Mech Plasma Cutter
