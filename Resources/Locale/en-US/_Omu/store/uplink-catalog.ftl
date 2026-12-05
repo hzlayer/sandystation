@@ -38,6 +38,7 @@ uplink-bloodred-headphones-desc = Looks stylish, and synergizes with the Shredde
 uplink-hobbyist-spellbook-name = Hobbyist Spell Book
 uplink-hobbyist-spellbook-desc = A book given out by the Wizard Federation to get avid fanatics to finally shut up. Contains the spells: Spark, Cure Wounds, Conjure Peel, Abracaweh, and Lessest Magic Missile.
 
+
 uplink-voodoo-doll-name = Wicker Doll
 uplink-voodoo-doll-desc = A cursed wicker doll. Bind someone to it by using the doll on their DNA, fingerprints, or even them directly. Different fates await your victim depending on the doll's limb you interact with or items you use on it...
 
@@ -65,3 +66,4 @@ uplink-fake-taiwan-pond-bundle-desc = A China lake painted to look like a Taiwan
 
 uplink-intercontinental-belt-name = Intercontinental Champion Belt
 uplink-intercontinental-belt-desc = You feel this world-class wrestling title belt emanating the sweat, blood and tears of the Heartcrush Kid himself. Putting this on reminds you of an era once filled with Attitude, allowing you to terrorize the station with the knowledge that wrestling was never fake.
+

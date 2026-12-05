@@ -1,5 +1,5 @@
 - type: entity
-  parent: [BaseItem, BaseMajorContraband] # Omu, make it contra.
+  parent: BaseItem
   id: BaseXenomorphOrgan
   abstract: true
   components:

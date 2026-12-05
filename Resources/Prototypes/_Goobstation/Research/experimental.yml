@@ -86,27 +86,20 @@
   technologyPrerequisites:
   - AdvancedAnomalyResearch
 
-# omu start PR#1090
-# OLD ONE
-#- type: technology # Omu, convert this into an antag item instead.
-#  id: XenoBiology # :trollface:
-#  name: research-technology-xeno-biology
-# OLD ONE
-#- type: technology
-#  id: XenoCompatibility
-#  name: research-technology-xeno-compatibility
-#  icon:
-#    sprite: _White/Mobs/Aliens/Xenomorphs/drone.rsi
-#    state: xenomorph
-#  discipline: Experimental
-#  tier: 2
-#  cost: 15000
-#  recipeUnlocks:
-#  - XenoCompatibilityImplanter
-#  position: -5,0
-#  technologyPrerequisites:
-#  - ExperimentalScience
-# omu end PR#1090
+- type: technology
+  id: XenoBiology # :trollface:
+  name: research-technology-xeno-biology
+  icon:
+    sprite: _White/Mobs/Aliens/Xenomorphs/drone.rsi
+    state: xenomorph
+  discipline: Experimental
+  tier: 2
+  cost: 15000
+  recipeUnlocks:
+  - XenoCompatibilityImplanter
+  position: -5,0
+  technologyPrerequisites:
+  - ExperimentalScience
 
 - type: technology
   id: XenobagHolding

@@ -88,7 +88,7 @@
     Telecrystal: 125
   categories:
     - UplinkDisruption
-
+    
 - type: listing
   id: UplinkSwordfish
   name: uplink-swordfish-name
@@ -169,7 +169,7 @@
     Telecrystal: 3
   categories:
   - UplinkWearables
-
+ 
 - type: listing
   id: UplinkHobbyistSpellBook
   name: uplink-hobbyist-spellbook-name
@@ -185,7 +185,7 @@
     whitelist:
     - Chaplain
     - Librarian
-
+ 
 - type: listing
   id: UplinkVoodooDoll
   name: uplink-voodoo-doll-name
@@ -306,3 +306,4 @@
     Telecrystal: 40
   categories:
   - UplinkWeaponry
+

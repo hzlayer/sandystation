@@ -635,7 +635,7 @@
     - MedicalBoards
     - MedicalBoardsGoob
     - Janitor
-    #- Genetics # Omu, this pack is currently empty
+    - Genetics
     - MedicalCloning
     # Einstein Engines Packs
     - Translators # Language
