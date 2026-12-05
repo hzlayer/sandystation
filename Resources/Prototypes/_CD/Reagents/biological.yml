@@ -17,7 +17,12 @@
             type:
             - Human
             inverted: true
+      - !type:ModifyBloodLevel
+        amount: 0.45
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Synth ]
   footstepSound:
     collection: FootstepBlood
     params:
-      volume: 6
+     volume: 6

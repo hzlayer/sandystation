@@ -148,8 +148,6 @@
     cellularDamageMultiplier: 0.2
   - type: ZombieImmune
   - type: BlockInjection
-    blockPatches: true
-    denyMessage: synth-injection-denied
   - type: Tag
     tags:
     - CanPilot
