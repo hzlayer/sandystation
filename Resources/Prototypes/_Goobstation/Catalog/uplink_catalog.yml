@@ -1145,7 +1145,7 @@
   cost:
     Telecrystal: 66
   categories:
- - UplinkImplants
+  - UplinkImplants
   conditions:
   - !type:StoreWhitelistCondition
     blacklist:
