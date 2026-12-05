@@ -1136,21 +1136,21 @@
       tags:
       - ContractorUplink
 
-#- type: listing # Omu
-#  id: UplinkAutosurgeonBerserkerHeart
-#  name: uplink-autosurgeon-berserker-heart-name
-#  description: uplink-autosurgeon-berserker-heart-desc
-#  icon: { sprite: _Goobstation/Objects/Misc/berserker_heart.rsi, state: icon }
-#  productEntity: AutosurgeonBerserker
-#  cost:
-#    Telecrystal: 66
-#  categories:
-# - UplinkImplants
-#  conditions:
-#  - !type:StoreWhitelistCondition
-#    blacklist:
-#      tags:
-#      - ContractorUplink
+- type: listing # Omu
+  id: UplinkAutosurgeonBerserkerHeart
+  name: uplink-autosurgeon-berserker-heart-name
+  description: uplink-autosurgeon-berserker-heart-desc
+  icon: { sprite: _Goobstation/Objects/Misc/berserker_heart.rsi, state: icon }
+  productEntity: AutosurgeonBerserker
+  cost:
+    Telecrystal: 66
+  categories:
+ - UplinkImplants
+  conditions:
+  - !type:StoreWhitelistCondition
+    blacklist:
+      tags:
+      - ContractorUplink
 
 - type: listing
   id: UplinkAutosurgeonJumpstarter
