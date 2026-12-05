@@ -55,7 +55,7 @@
   - type: AutoImplant
     implants:
     - SpaceItalianTranslatorImplant   #chefs should speak space italian
-#  - type: GrantCqc                    #Chefs should have CqC # Omu, remove CQC
+  - type: GrantCqc                    #Chefs should have CqC
 # Goobstation end
 
 - type: randomHumanoidSettings

@@ -86,7 +86,7 @@
       - ScatteringGrenade
   - type: GuideHelp
     guides:
-    - Capoeira
+    - KungFuDragon
   - type: StealTarget
     stealGroup: WeaponSecHeadSword
 
