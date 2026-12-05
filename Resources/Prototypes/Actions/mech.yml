@@ -48,3 +48,27 @@
       state: mech_eject
   - type: InstantAction
     event: !type:MechEjectPilotEvent
+
+- type: entity
+  id: ActionMechOverclock
+  name: Overclock
+  description: Doubles movement speed at the cost of increased power consumption.
+  components:
+  - type: InstantAction
+    event: !type:OverclockActionEvent
+  - type: Action
+    icon:
+      sprite: Interface/Actions/actions_mecha.rsi
+      state: mech_overload_off
+
+- type: entity
+  id: ActionWallBump
+  name: Toggle Wall Smash
+  description: Toggle the ability for the mech to smash into walls
+  components:
+  - type: InstantAction
+    event: !type:WallBumpActionEvent
+  - type: Action
+    icon:
+      sprite: Interface/Actions/actions_mecha.rsi
+      state: mech_overload_on

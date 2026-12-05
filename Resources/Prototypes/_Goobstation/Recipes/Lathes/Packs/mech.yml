@@ -59,6 +59,7 @@
   - MechEquipmentDrill
   - MechEquipmentDrillDiamond
   - MechEquipmentKineticAccelerator
+  - MechEquipmentPlasmaCutter
 
 - type: latheRecipePack
   id: MechWeaponsCivilian

@@ -179,6 +179,14 @@ public abstract partial class SharedMechSystem : EntitySystem
         _actions.AddAction(pilot, ref component.MechUiActionEntity, component.MechUiAction, mech);
         _actions.AddAction(pilot, ref component.MechEjectActionEntity, component.MechEjectAction, mech);
         _actions.AddAction(pilot, ref component.ToggleActionEntity, component.ToggleAction, mech); //Goobstation Mech Lights toggle action
+        if (TryComp<OverclockComponent>(mech, out var overClock))
+        {
+            _actions.AddAction(pilot, ref component.MechOverclockActionEntity, component.MechOverclockAction, mech); // Sandystation Add mech overclock
+        }
+        if (TryComp<MechWallBumpComponent>(mech, out var wallBump)&& !wallBump.ActivateOnOverclock)
+        {
+            _actions.AddAction(pilot, ref component.WallBumpActionEntity, component.WallBumpAction, mech);
+        }
 
         if (component.MechSpecialAction != null)       //Omu add mech special actions
         {
