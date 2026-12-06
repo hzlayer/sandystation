@@ -84,9 +84,6 @@
       - Whistle
       - BalloonPopper
       - ScatteringGrenade
-  - type: GuideHelp
-    guides:
-    - Capoeira
   - type: StealTarget
     stealGroup: WeaponSecHeadSword
 

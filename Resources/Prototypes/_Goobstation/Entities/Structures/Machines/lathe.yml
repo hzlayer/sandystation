@@ -242,7 +242,7 @@
     - ExperimentalScienceGoob
     - MechBoardsScience
     - Pinpointers
-    #- Genetics # Omu, this pack is currently empty
+    - Genetics
     - XenobioPack
     - XenobagHoldingPack
     # Einstein Engines Packs

@@ -18,10 +18,10 @@
   - type: SolutionContainerManager
     solutions:
       pen:
-        maxVol: 15 #Omu Nerf
+        maxVol: 40
         reagents:
         - ReagentId: Ichor
-          Quantity: 10 #Omu Nerf
+          Quantity: 35
         - ReagentId: TranexamicAcid
           Quantity: 5
   - type: StaticPrice
