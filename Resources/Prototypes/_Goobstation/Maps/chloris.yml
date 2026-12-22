@@ -71,7 +71,7 @@
             Reporter: [ 1, 2 ]
             RadioHost: [ 1, 1 ] # Omu
             ServiceWorker: [ 3, 4 ]
-            Zookeeper: [ 1, 1 ]
+            #Zookeeper: [ 1, 1 ] this breaks idk tbd fix later because omu changed shit
             Passenger: [ -1, -1 ]
             # silicon
             StationAi: [ 1, 1 ]
